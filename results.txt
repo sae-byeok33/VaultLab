@@ -1,0 +1,16 @@
+143.0.7499.0
+localhost:3001 /  200
+localhost:8080 /realms/vault/protocol/openid-connect/auth file-a 200
+localhost:8080 /realms/vault/login-actions/authenticate file-a 302
+localhost:3001 /  200
+localhost:3002 /  200
+localhost:8080 /realms/vault/protocol/openid-connect/auth file-b 302
+localhost:3002 /  200
+bytes 68 112 68 212526c95c952d03e471ee00eac4ea5985a686aaf640b58477c877e081df81ef
+fresh ['file-b']
+localhost:8080 /realms/vault/protocol/openid-connect/logout file-b 302
+localhost:3002 /  200
+localhost:8080 /realms/vault/protocol/openid-connect/auth file-b 200
+localhost:3001 /  200
+localhost:8080 /realms/vault/protocol/openid-connect/auth file-a 200
+PASS

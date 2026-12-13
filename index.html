@@ -1,0 +1,16 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vault Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f7;color:#172f46;font:17px Arial,sans-serif;--ink:#1458bf}
+body.b{--ink:#007766}header{display:flex;align-items:center;justify-content:space-between;background:#102c43;color:white;padding:19px 6%}
+strong{font-size:23px}main{max-width:760px;margin:30px auto;padding:0 15px}
+section{background:white;padding:30px 38px;border-radius:16px;box-shadow:0 8px 30px #1133440a}
+b,a{color:var(--ink)}h1{font-size:35px;margin:12px 0}p{margin:8px 0 20px;color:#496071}
+input,button{padding:12px;font:inherit;border:1px solid #bbcbd6;border-radius:7px}input{width:100%;margin:6px 0 16px}button{background:var(--ink);color:white;border:none;cursor:pointer;font-weight:bold}form button{width:100%}header button{background:#ffffff1a;font-size:15px;margin-left:15px}output{display:block;margin-top:15px;line-height:1.6;color:var(--ink);overflow-wrap:anywhere}footer{display:flex;justify-content:space-between;margin:22px 0;color:#496071}a{font-weight:bold}
+</style><body><div id="wait">Keycloak 인증 확인 중…</div>
+<div hidden id="screen"><header><strong>Vault Lab</strong><div><span id="account"></span><button id="logout">로그아웃</button></div></header>
+<main><section><b id="service"></b><h1></h1><p id="desc"></p>
+<form><label>파일 선택<input type="file" required></label>
+<label>파일 암호 (12자 이상)<input type="password" minlength="12" autocomplete="off" required placeholder="로그인 비밀번호와 다른 암호를 사용하세요"></label>
+<button></button></form><output aria-live="polite"></output></section>
+<footer><span>AES-256-GCM &nbsp; / &nbsp; PBKDF2-SHA256</span><a></a></footer></main></div>
+<script type="module" src="/app.js"></script></body></html>
